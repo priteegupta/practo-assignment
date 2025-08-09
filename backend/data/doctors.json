@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sheelavathi Natraj",
+    "specialty": "Dermatologist",
+    "clinic": "Sapphire Skin And Aesthetics Clinic",
+    "years_experience": 21,
+    "location": "JP Nagar",
+    "rating": 94,
+    "stories": 1506,
+    "available": true,
+    "fees": 800,
+    "gender": "female"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rajesh Khurana",
+    "specialty": "Dermatologist",
+    "clinic": "Aesthetic Heart Dermatology & Cardiology Clinic",
+    "years_experience": 13,
+    "location": "Jayanagar",
+    "rating": 97,
+    "stories": 159,
+    "available": true,
+    "fees": 800,
+    "gender": "male"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Priya Bansal",
+    "specialty": "Dermatologist",
+    "clinic": "DermaCure Clinic",
+    "years_experience": 8,
+    "location": "Koramangala",
+    "rating": 92,
+    "stories": 245,
+    "available": false,
+    "fees": 600,
+    "gender": "female"
+  }
+]
